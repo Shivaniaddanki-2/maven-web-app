@@ -7,8 +7,8 @@
   <h2> Call Us : +91-989898989</h2>
   
   <h3> Our Ofc Location : Ameerpet, Hyderbad </h3>
-<p> THANKS FOR CHOOSING DevSecOps with AWS &&&&& AI !!!!!</p>
-<marquee>LEARN HERE AND LEAD ANYWHERE!!!!!!!!!! </marquee>
+<p> THANKS FOR CHOOSING devops and  AI !!!!!</p>
+<marquee>Learn here and lead everywhere!!!!!!!!!! </marquee>
 
 
 </body>
